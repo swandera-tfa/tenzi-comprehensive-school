@@ -221,3 +221,59 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;color:var(--t
 .demo-sign{background:#FFD21F;color:#1a1a1a;text-align:center;font-size:28px;font-weight:800;letter-spacing:.14em;padding:14px 16px;text-transform:uppercase}
 
 .demo-sign-link{text-decoration:none;display:block}
+
+/* ---------- School pages (added Dec 4, 2026) ---------- */
+.tag{display:inline-block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;
+  color:var(--gold-dark);background:var(--cream-2);border-radius:999px;padding:4px 12px;align-self:flex-start}
+.muted{color:var(--grey)}
+.prose p{max-width:44em}
+.prose p + p{margin-top:14px}
+.flow > * + *{margin-top:28px}
+.cols-2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cols-sidebar{display:grid;grid-template-columns:1.6fr 1fr;gap:36px;align-items:start}
+.photo img{border-radius:var(--radius);width:100%;height:auto}
+.photo figcaption{color:var(--grey);font-size:.88rem;margin-top:10px}
+.table-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fffdf7;border:1px solid var(--card-line);
+  border-radius:12px;overflow:hidden;font-size:.97rem}
+caption{text-align:left;color:var(--grey);font-size:.92rem;margin-bottom:10px;caption-side:top}
+th{background:var(--teal);color:var(--cream);text-align:left;padding:12px 16px;font-size:.9rem}
+td{padding:11px 16px;border-top:1px solid var(--card-line);vertical-align:top}
+td.num,th.num{font-variant-numeric:tabular-nums}
+.list{list-style:none;display:grid;gap:10px}
+.list li{padding-left:22px;position:relative}
+.list li::before{content:"\2014";position:absolute;left:0;color:var(--gold-dark)}
+.list-check li::before{content:"\2713";font-weight:700}
+.steps{display:grid;gap:16px;counter-reset:step}
+.step{display:flex;gap:18px;background:#fffdf7;border:1px solid var(--card-line);
+  border-radius:var(--radius);padding:22px 24px}
+.step::before{counter-increment:step;content:counter(step);flex:0 0 auto;width:38px;height:38px;
+  border-radius:50%;background:var(--gold);color:var(--teal-deep);font-weight:800;
+  display:flex;align-items:center;justify-content:center;font-size:1.05rem}
+.step h3{font-size:1.15rem;margin-bottom:6px}
+.step p{color:var(--grey);font-size:.97rem}
+.timeline{display:grid}
+.slot{display:flex;gap:20px;padding:10px 0;border-bottom:1px solid var(--card-line)}
+.slot time{font-weight:700;color:var(--teal);min-width:52px;font-variant-numeric:tabular-nums}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.pill{background:#fffdf7;border:1px solid var(--card-line);border-radius:999px;padding:8px 16px;font-size:.93rem}
+.post{display:grid;grid-template-columns:104px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.post time{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dark);font-weight:700;padding-top:5px}
+.post h3{font-size:1.25rem;margin-bottom:6px}
+.post p{color:var(--grey);font-size:.97rem}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{font-weight:600;font-size:.92rem}
+.field input,.field select,.field textarea{font:inherit;padding:11px 14px;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.field textarea{min-height:110px;resize:vertical}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-note{color:var(--grey);font-size:.9rem}
+.form-done{background:var(--sage);border-radius:var(--radius);padding:24px 26px}
+.form-done h4{font-family:var(--serif);font-size:1.2rem;color:var(--teal);margin-bottom:6px}
+button.btn{cursor:pointer;font-family:inherit}
+@media (max-width:900px){
+  .cols-2,.cols-3,.cols-sidebar{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .post{grid-template-columns:1fr;gap:6px}
+}
