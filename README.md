@@ -28,7 +28,7 @@ Two further Silas-directed additions, neither of which is in the artifact:
 
 | File | What it is |
 |---|---|
-| `index.html` | The school homepage — a faithful replica of the artifact: hero, 5-fact strip, "The Tenzi graduate" profile, 3 feature cards, "A term at Tenzi" gallery, founder quote, CBE Ignited partnership, news, footer. |
+| `index.html` | The school homepage — a faithful replica of the artifact: hero, 5-fact strip, "The Tenzi graduate" profile, 3 feature cards, "A term at Tenzi" gallery, founder quote, news, footer. |
 | `platform.html` | **Demo layer:** TFA OneAPP overview — one sign-in, six doors (Director & Principal, Bursar, Teacher, Learner, Parent, Deputy (Academics)), the three services, full-suite pricing. |
 | `sos.html` | **Demo layer:** TFAL SOS, the school ERP — Plan & Connect (PCTF). Problem → how SOS answers it → who sees what. |
 | `lms.html` | **Demo layer:** TFAL LMS (Tenzi), the digital classroom — Teach (PCTF). Same problem → answer → who shape. |
