@@ -169,7 +169,7 @@
       </form>
       <div class="form-done" id="registrationSuccess" hidden>
         <h4>Registration received</h4>
-        <p>Thank you — your registration has been received. The school office will contact you to complete enrollment.</p>
+        <p>Thank you — your registration has been received. The school office will contact you to complete enrollment.</p><p style="margin-top:14px"><strong>Next step (optional):</strong> you can pay the registration fee online now — you will receive a payment receipt by email.</p><div class="btn-row" style="margin-top:10px"><a class="btn btn-gold" href="https://buy.stripe.com/test_14AfZidle1lW2xdcS8gA800" target="_blank" rel="noopener">Pay registration fee online</a></div><p class="form-note" style="margin-top:10px">Secure checkout by Stripe. Demo checkout — no real charge is made.</p>
       </div>
       <div class="form-done" id="registrationError" hidden style="background:#f7e0d4">
         <h4>Something went wrong</h4>
@@ -217,7 +217,7 @@
 </footer>
 <script>
 // Registration form endpoint — paste the live endpoint URL here when the form is wired up.
-const REGISTRATION_ENDPOINT = "";
+const REGISTRATION_ENDPOINT = "https://script.google.com/macros/s/AKfycbxyWy67OANa3fS6HaxZlL58ww_99hWFalKdGoF-hVljX3PDqHqKrGOXZMAd5YuCzlT0BA/exec";
 
 (function () {
   var form = document.getElementById('registrationForm');
