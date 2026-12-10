@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration · Tenzi Comprehensive School — Port Victoria · Busia</title>
+<meta name="description" content="Student registration and intake form for new students joining Tenzi Comprehensive School in Port Victoria, Busia.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html">
+      <svg class="logo" width="44" height="52" viewBox="0 0 44 52" aria-hidden="true">
+        <path d="M22 2 L40 8 V26 C40 38 32 46 22 50 C12 46 4 38 4 26 V8 Z" fill="none" stroke="#faf6ec" stroke-width="2.4"/>
+        <circle cx="22" cy="15" r="5.5" fill="#d2a327"/>
+        <line x1="11" y1="27" x2="33" y2="27" stroke="#faf6ec" stroke-width="2.2"/>
+        <line x1="13" y1="33" x2="31" y2="33" stroke="#faf6ec" stroke-width="2.2"/>
+        <line x1="15" y1="39" x2="29" y2="39" stroke="#faf6ec" stroke-width="2.2"/>
+      </svg>
+      <span>
+        <span class="brand-name">Tenzi Comprehensive School</span>
+        <span class="brand-sub" style="display:block">PORT VICTORIA · BUSIA</span>
+      </span>
+    </a>
+    <div class="header-actions">
+    <a class="btn btn-gold header-login" href="https://oneapp.tenzischool.com/dashboard">Log in to the Portal</a>
+    </div>
+    <input class="nav-toggle" type="checkbox" id="nav-toggle">
+    <label class="nav-burger" for="nav-toggle">Menu</label>
+    <nav class="topnav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="learning.html">Learning</a>
+      <a href="student-life.html">Student Life</a>
+      <a href="community.html">Community</a>
+      <a href="news.html">News &amp; Media</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="resources.html">Resources</a>
+      <a href="register.html" style="background:var(--gold);color:var(--teal-deep);font-weight:700">Register</a>
+    </nav>
+  </div>
+</header>
+<a class="demo-sign-link" href="https://oneapp.tenzischool.com/dashboard"><div class="demo-sign">DEMO SITE</div></a>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> · Register</p>
+    <p class="eyebrow">Admissions</p>
+    <h1>Student Registration</h1>
+    <p>This is the student registration / intake form for new students joining Tenzi Comprehensive School. Complete the form below and the school office will contact you to complete enrollment.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap flow">
+    <div class="prose"><p class="eyebrow" style="color:var(--gold-dark)">Registration form</p><h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem);margin-top:10px">Register a student</h2></div>
+    <p class="form-note">Fields marked * are required.</p>
+    <div>
+      <form id="registrationForm">
+        <h3 style="margin:6px 0 16px">Student information</h3>
+        <div class="form-grid">
+          <div class="field"><label for="reg-first-name">First name *</label><input id="reg-first-name" name="first_name" type="text" autocomplete="given-name" required></div>
+          <div class="field"><label for="reg-last-name">Last name *</label><input id="reg-last-name" name="last_name" type="text" autocomplete="family-name" required></div>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="reg-dob">Date of birth *</label><input id="reg-dob" name="date_of_birth" type="date" autocomplete="bday" required></div>
+          <div class="field">
+            <label for="reg-gender">Gender</label>
+            <select id="reg-gender" name="gender">
+              <option value="">Select (optional)</option>
+              <option>Female</option>
+              <option>Male</option>
+              <option>Non-binary</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="reg-grade">Grade applying for *</label>
+            <select id="reg-grade" name="grade_applying_for" required>
+              <option value="">Select a grade</option>
+              <option>Kindergarten</option>
+              <option>Grade 1</option>
+              <option>Grade 2</option>
+              <option>Grade 3</option>
+              <option>Grade 4</option>
+              <option>Grade 5</option>
+              <option>Grade 6</option>
+              <option>Grade 7</option>
+              <option>Grade 8</option>
+              <option>Grade 9</option>
+              <option>Grade 10</option>
+              <option>Grade 11</option>
+              <option>Grade 12</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="reg-year">School year</label>
+            <select id="reg-year" name="school_year">
+              <option value="">Select a school year</option>
+              <option>2026–2027</option>
+              <option>2027–2028</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="reg-student-id">Student ID (if returning)</label><input id="reg-student-id" name="student_id" type="text"></div>
+          <div class="field"><label for="reg-prev-school">Previous school</label><input id="reg-prev-school" name="previous_school" type="text"></div>
+        </div>
+
+        <h3 style="margin:30px 0 16px">Parent / Guardian</h3>
+        <div class="form-grid">
+          <div class="field"><label for="reg-guardian-name">Full name *</label><input id="reg-guardian-name" name="guardian_name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="reg-guardian-rel">Relationship to student *</label><input id="reg-guardian-rel" name="guardian_relationship" type="text" required></div>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="reg-guardian-email">Email *</label><input id="reg-guardian-email" name="guardian_email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="reg-guardian-phone">Phone *</label><input id="reg-guardian-phone" name="guardian_phone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="field"><label for="reg-street">Home address — Street</label><input id="reg-street" name="address_street" type="text" autocomplete="street-address"></div>
+        <div class="form-grid">
+          <div class="field"><label for="reg-city">City</label><input id="reg-city" name="address_city" type="text" autocomplete="address-level2"></div>
+          <div class="field"><label for="reg-state">State</label><input id="reg-state" name="address_state" type="text" autocomplete="address-level1"></div>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="reg-zip">ZIP code</label><input id="reg-zip" name="address_zip" type="text" inputmode="numeric" autocomplete="postal-code"></div>
+          <div class="field"></div>
+        </div>
+
+        <h3 style="margin:30px 0 16px">Emergency contact</h3>
+        <div class="form-grid">
+          <div class="field"><label for="reg-emg-name">Full name *</label><input id="reg-emg-name" name="emergency_name" type="text" required></div>
+          <div class="field"><label for="reg-emg-phone">Phone *</label><input id="reg-emg-phone" name="emergency_phone" type="tel" required></div>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="reg-emg-rel">Relationship *</label><input id="reg-emg-rel" name="emergency_relationship" type="text" required></div>
+          <div class="field"></div>
+        </div>
+
+        <h3 style="margin:30px 0 16px">Program &amp; interests</h3>
+        <div class="form-grid">
+          <div class="field"><label for="reg-program">Program or course interest</label><input id="reg-program" name="program_interest" type="text"></div>
+          <div class="field">
+            <label for="reg-heard">How did you hear about us</label>
+            <select id="reg-heard" name="heard_about">
+              <option value="">Select (optional)</option>
+              <option>Website</option>
+              <option>Social media</option>
+              <option>Referral</option>
+              <option>Event</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="reg-notes">Additional notes</label><textarea id="reg-notes" name="additional_notes"></textarea></div>
+
+        <div class="field" style="margin-top:18px">
+          <label for="reg-consent" style="display:flex;gap:10px;align-items:flex-start;font-weight:400">
+            <input id="reg-consent" name="consent" type="checkbox" required style="width:auto;margin-top:5px">
+            <span>I confirm the information provided is accurate and I agree to be contacted about this registration. *</span>
+          </label>
+        </div>
+
+        <div class="btn-row" style="margin-top:10px"><button class="btn btn-gold" type="submit">Submit registration</button></div>
+      </form>
+      <div class="form-done" id="registrationSuccess" hidden>
+        <h4>Registration received</h4>
+        <p>Thank you — your registration has been received. The school office will contact you to complete enrollment.</p>
+      </div>
+      <div class="form-done" id="registrationError" hidden style="background:#f7e0d4">
+        <h4>Something went wrong</h4>
+        <p>Your registration could not be sent. Please check your connection and try again, or contact the school office for help.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-name">TENZI COMPREHENSIVE SCHOOL</div>
+    <p class="foot-intro">A boarding school on the shore of Lake Victoria, teaching the Kenyan CBE, Cambridge and U.S. Common Core curricula side by side.</p>
+    <div class="foot-cols">
+      <div>
+        <h4>Explore</h4>
+        <a href="about.html">About</a>
+        <a href="learning.html">Learning</a>
+        <a href="student-life.html">Student Life</a>
+        <a href="news.html">News &amp; Media</a>
+      </div>
+      <div>
+        <h4>Admissions</h4>
+        <a href="admissions.html">Apply for 2027 entry</a>
+        <a href="admissions.html#fees">Fees &amp; scholarships</a>
+        <a href="contact.html">Visit the school</a>
+        <a href="faqs.html">FAQs</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="plain">Port Victoria, Busia County, Kenya</div>
+        <a href="mailto:admin@tfalearning.com">admin@tfalearning.com</a>
+        <div class="plain">+254 700 000 000</div>
+        <a href="contact.html">Call the admissions office</a>
+      </div>
+    </div>
+    <div class="foot-connect">Connect with TFA Learning: <a href="https://tfalearning.com" target="_blank" rel="noopener">tfalearning.com</a> &middot; <a href="https://tfalearning.com/resources" target="_blank" rel="noopener">Resource Library</a></div>
+      <div class="foot-bar">
+      <span>© 2026 Tenzi Comprehensive School</span>
+      <span>Privacy · Terms · Safeguarding</span>
+      <span class="disclaimer">Concept site with sample content. Illustrations stand in for the school's own photography; figures, dates and contact details are placeholders.</span>
+    </div>
+  </div>
+</footer>
+<script>
+// Registration form endpoint — paste the live endpoint URL here when the form is wired up.
+const REGISTRATION_ENDPOINT = "";
+
+(function () {
+  var form = document.getElementById('registrationForm');
+  var successPanel = document.getElementById('registrationSuccess');
+  var errorPanel = document.getElementById('registrationError');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    errorPanel.hidden = true;
+    if (!REGISTRATION_ENDPOINT) {
+      form.hidden = true;
+      successPanel.hidden = false;
+      successPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    var submitBtn = form.querySelector('button[type="submit"]');
+    submitBtn.disabled = true;
+    fetch(REGISTRATION_ENDPOINT, { method: 'POST', mode: 'no-cors', body: new FormData(form) })
+      .then(function (res) {
+        if (res.ok || res.type === 'opaque') {
+          form.hidden = true;
+          successPanel.hidden = false;
+          successPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          throw new Error('Submission failed');
+        }
+      })
+      .catch(function () {
+        submitBtn.disabled = false;
+        errorPanel.hidden = false;
+      });
+  });
+})();
+</script>
+</body>
+</html>
